@@ -1,0 +1,5 @@
+/* Wide tables keep their columns readable and scroll inside the page. */
+.vp-doc table { display: block; overflow-x: auto; }
+.vp-doc td:first-child { white-space: nowrap; }
+.vp-doc td code { white-space: nowrap; }
+.vp-doc td:last-child { min-width: 260px; }

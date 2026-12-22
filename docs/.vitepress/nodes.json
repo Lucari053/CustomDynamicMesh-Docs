@@ -1,0 +1,5084 @@
+{
+ "UMeshletComponent.SetLodScale": {
+  "title": "Set Lod Scale",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Scale",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetNestedSlots": {
+  "title": "Set Nested Slots",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Slots",
+    "k": "struct",
+    "c": "array",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetSlotLocked": {
+  "title": "Set Slot Locked",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Slot",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Locked",
+    "k": "bool",
+    "c": "",
+    "v": "false"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.IsSlotLocked": {
+  "title": "Is Slot Locked",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Slot",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetJoinCrowd": {
+  "title": "Set Join Crowd",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Join",
+    "k": "bool",
+    "c": "",
+    "v": "false"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.GetCrowdBand": {
+  "title": "Get Crowd Band",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "int",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetPoseSource": {
+  "title": "Set Pose Source",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Source",
+    "k": "object",
+    "c": "",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.GetPoseComponent": {
+  "title": "Get Pose Component",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "object",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetRagdoll": {
+  "title": "Set Ragdoll",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Enable",
+    "k": "bool",
+    "c": "",
+    "v": "false"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetRagdollBelow": {
+  "title": "Set Ragdoll Below",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Simulate",
+    "k": "bool",
+    "c": "",
+    "v": "false"
+   },
+   {
+    "n": "Include Self",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetRagdollBlendWeight": {
+  "title": "Set Ragdoll Blend Weight",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Weight",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   },
+   {
+    "n": "Include Self",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.GetRagdollBlendWeight": {
+  "title": "Get Ragdoll Blend Weight",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "float",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.IsBoneSimulated": {
+  "title": "Is Bone Simulated",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.BlendOutRagdoll": {
+  "title": "Blend Out Ragdoll",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Blend Time",
+    "k": "float",
+    "c": "",
+    "v": "0.3"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.IsRagdollBlending": {
+  "title": "Is Ragdoll Blending",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.IsRagdoll": {
+  "title": "Is Ragdoll",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.GetConstraintNames": {
+  "title": "Get Constraint Names",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "name",
+    "c": "array"
+   }
+  ]
+ },
+ "UMeshletComponent.GetConstraintBones": {
+  "title": "Get Constraint Bones",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Joint",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "Child Bone",
+    "k": "name",
+    "c": ""
+   },
+   {
+    "n": "Parent Bone",
+    "k": "name",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.AddConstraint": {
+  "title": "Add Constraint",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Joint",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Child Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Parent Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Swing 1",
+    "k": "float",
+    "c": "",
+    "v": "45.0"
+   },
+   {
+    "n": "Swing 2",
+    "k": "float",
+    "c": "",
+    "v": "45.0"
+   },
+   {
+    "n": "Twist",
+    "k": "float",
+    "c": "",
+    "v": "45.0"
+   },
+   {
+    "n": "Disable Collision",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.RemoveConstraint": {
+  "title": "Remove Constraint",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Joint",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.BreakConstraint": {
+  "title": "Break Constraint",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Joint",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.RestoreConstraint": {
+  "title": "Restore Constraint",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Joint",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.IsConstraintBroken": {
+  "title": "Is Constraint Broken",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Joint",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetConstraintAngularLimits": {
+  "title": "Set Constraint Angular Limits",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Joint",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Swing 1",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   },
+   {
+    "n": "Swing 2",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   },
+   {
+    "n": "Twist",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.GetConstraintAngularLimits": {
+  "title": "Get Constraint Angular Limits",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Joint",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "Swing 1",
+    "k": "float",
+    "c": ""
+   },
+   {
+    "n": "Swing 2",
+    "k": "float",
+    "c": ""
+   },
+   {
+    "n": "Twist",
+    "k": "float",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetConstraintLinearLimit": {
+  "title": "Set Constraint Linear Limit",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Joint",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Limit",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetConstraintBreakable": {
+  "title": "Set Constraint Breakable",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Joint",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Linear Threshold",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   },
+   {
+    "n": "Angular Threshold",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetConstraintCollision": {
+  "title": "Set Constraint Collision",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Joint",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Collide",
+    "k": "bool",
+    "c": "",
+    "v": "false"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetConstraintAngularDrive": {
+  "title": "Set Constraint Angular Drive",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Joint",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Target",
+    "k": "rotator",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Stiffness",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   },
+   {
+    "n": "Damping",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   },
+   {
+    "n": "Max Force",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetConstraintProfile": {
+  "title": "Set Constraint Profile",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Joint",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Profile",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.ResetConstraints": {
+  "title": "Reset Constraints",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.IsSkinned": {
+  "title": "Is Skinned",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.IsBoneCut": {
+  "title": "Is Bone Cut",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetVertexPosition": {
+  "title": "Set Vertex Position",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Vertex ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   },
+   {
+    "n": "New Position",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Space",
+    "k": "byte",
+    "c": "",
+    "v": "World"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.AddVertex": {
+  "title": "Add Vertex",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Position",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Normal",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "UV",
+    "k": "struct",
+    "c": "",
+    "v": "0, 0"
+   },
+   {
+    "n": "Space",
+    "k": "byte",
+    "c": "",
+    "v": "World"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "int",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.AddTriangle": {
+  "title": "Add Triangle",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Vertex A",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   },
+   {
+    "n": "Vertex B",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   },
+   {
+    "n": "Vertex C",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "New Triangle",
+    "k": "int",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.RemoveTriangle": {
+  "title": "Remove Triangle",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Triangle ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.RemoveVertex": {
+  "title": "Remove Vertex",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Vertex ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.CommitGeometry": {
+  "title": "Commit Geometry",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Collision",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.ResetGeometry": {
+  "title": "Reset Geometry",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.Raycast": {
+  "title": "Raycast",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Origin",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Direction",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Max Dist",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   }
+  ],
+  "out": [
+   {
+    "n": "Out Hit",
+    "k": "struct",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.OverlapSphere": {
+  "title": "Overlap Sphere",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Center",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Radius",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "object",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.OverlapBox": {
+  "title": "Overlap Box",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Center",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Half Extent",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Rotation",
+    "k": "rotator",
+    "c": "",
+    "v": "0, 0, 0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "object",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.OverlapCylinder": {
+  "title": "Overlap Cylinder",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Center",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Radius",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   },
+   {
+    "n": "Half Height",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   },
+   {
+    "n": "Rotation",
+    "k": "rotator",
+    "c": "",
+    "v": "0, 0, 0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "object",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.GetVertexPosition": {
+  "title": "Get Vertex Position",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Vertex ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   },
+   {
+    "n": "Space",
+    "k": "byte",
+    "c": "",
+    "v": "World"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "vector",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.RestPosition": {
+  "title": "Rest Position",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Vertex ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   },
+   {
+    "n": "Space",
+    "k": "byte",
+    "c": "",
+    "v": "World"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "vector",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.GetSkinBones": {
+  "title": "Get Skin Bones",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "name",
+    "c": "array"
+   }
+  ]
+ },
+ "UMeshletComponent.GetVertexWeights": {
+  "title": "Get Vertex Weights",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Vertex ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "struct",
+    "c": "array"
+   }
+  ]
+ },
+ "UMeshletComponent.GetTriangleWeights": {
+  "title": "Get Triangle Weights",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Triangle ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   },
+   {
+    "n": "Point",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Space",
+    "k": "byte",
+    "c": "",
+    "v": "World"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "struct",
+    "c": "array"
+   }
+  ]
+ },
+ "UMeshletComponent.GetTriangleBone": {
+  "title": "Get Triangle Bone",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Triangle ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   },
+   {
+    "n": "Point",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Space",
+    "k": "byte",
+    "c": "",
+    "v": "World"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "name",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetVertexWeights": {
+  "title": "Set Vertex Weights",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Vertex ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   },
+   {
+    "n": "Weights",
+    "k": "struct",
+    "c": "array",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetVertexBoneWeight": {
+  "title": "Set Vertex Bone Weight",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Vertex ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Weight",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.AddVertexBoneWeight": {
+  "title": "Add Vertex Bone Weight",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Vertex ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Weight",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.RemoveVertexBone": {
+  "title": "Remove Vertex Bone",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Vertex ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.AddBone": {
+  "title": "Add Bone",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Parent",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Rest",
+    "k": "transform",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Space",
+    "k": "byte",
+    "c": "",
+    "v": "World"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.RemoveBone": {
+  "title": "Remove Bone",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.RestoreBone": {
+  "title": "Restore Bone",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetBoneEditable": {
+  "title": "Set Bone Editable",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Editable",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.IsBoneEditable": {
+  "title": "Is Bone Editable",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetBoneLocalTransform": {
+  "title": "Set Bone Local Transform",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Local",
+    "k": "transform",
+    "c": "",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SetBoneTransform": {
+  "title": "Set Bone Transform",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Transform",
+    "k": "transform",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Space",
+    "k": "byte",
+    "c": "",
+    "v": "World"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.GetBoneLocalTransform": {
+  "title": "Get Bone Local Transform",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "transform",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.GetSkinBoneTransform": {
+  "title": "Get Skin Bone Transform",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Space",
+    "k": "byte",
+    "c": "",
+    "v": "World"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "transform",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.AddBoneCollision": {
+  "title": "Add Bone Collision",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.RemoveBoneCollision": {
+  "title": "Remove Bone Collision",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.HasBoneCollision": {
+  "title": "Has Bone Collision",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.GetTriangleVertices": {
+  "title": "Get Triangle Vertices",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Triangle ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "struct",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.GetTrianglePositions": {
+  "title": "Get Triangle Positions",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Triangle ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   },
+   {
+    "n": "Space",
+    "k": "byte",
+    "c": "",
+    "v": "World"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "A",
+    "k": "vector",
+    "c": ""
+   },
+   {
+    "n": "B",
+    "k": "vector",
+    "c": ""
+   },
+   {
+    "n": "C",
+    "k": "vector",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.IsTriangleValid": {
+  "title": "Is Triangle Valid",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Triangle ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.CreateTriangleArray": {
+  "title": "Create Triangle Array",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "object",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.CountMeshComponent": {
+  "title": "Count Mesh Component",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "int",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.GetCutFace": {
+  "title": "Get Cut Face",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Location",
+    "k": "vector",
+    "c": ""
+   },
+   {
+    "n": "Normal",
+    "k": "vector",
+    "c": ""
+   },
+   {
+    "n": "Area",
+    "k": "float",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SaveEdits": {
+  "title": "Save Edits",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Out Data",
+    "k": "byte",
+    "c": "array"
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.LoadEdits": {
+  "title": "Load Edits",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Data",
+    "k": "byte",
+    "c": "array",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.SaveActorEdits": {
+  "title": "Save Actor Edits",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Actor",
+    "k": "object",
+    "c": "",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Out Data",
+    "k": "byte",
+    "c": "array"
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.LoadActorEdits": {
+  "title": "Load Actor Edits",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Actor",
+    "k": "object",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Data",
+    "k": "byte",
+    "c": "array",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Out Pieces",
+    "k": "object",
+    "c": "array"
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.IsPiece": {
+  "title": "Is Piece",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.RebuildCollision": {
+  "title": "Rebuild Collision",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.FindNearestVertex": {
+  "title": "Find Nearest Vertex",
+  "sub": "Target is Meshlet Dynamic Mesh Component",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Triangle ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   },
+   {
+    "n": "Position",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Space",
+    "k": "byte",
+    "c": "",
+    "v": "World"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "int",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.OnConstraintBroken": {
+  "title": "On Constraint Broken (Meshlet)",
+  "sub": "",
+  "kind": "event",
+  "in": [],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Joint",
+    "k": "name",
+    "c": ""
+   },
+   {
+    "n": "Child Bone",
+    "k": "name",
+    "c": ""
+   },
+   {
+    "n": "Parent Bone",
+    "k": "name",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletComponent.OnPiecesSeparated": {
+  "title": "On Pieces Separated (Meshlet)",
+  "sub": "",
+  "kind": "event",
+  "in": [],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Pieces",
+    "k": "object",
+    "c": "array"
+   }
+  ]
+ },
+ "AMeshletActor.GetMeshletComponent": {
+  "title": "Get Meshlet Component",
+  "sub": "Target is Meshlet Actor",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "object",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.AddTriangle": {
+  "title": "Add Triangle",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Triangle ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.RemoveTriangle": {
+  "title": "Remove Triangle",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Triangle ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.AddTriangles": {
+  "title": "Add Triangles",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "IDs",
+    "k": "int",
+    "c": "array",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.RemoveTriangles": {
+  "title": "Remove Triangles",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "IDs",
+    "k": "int",
+    "c": "array",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.Clear": {
+  "title": "Clear",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.Contains": {
+  "title": "Contains",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Triangle ID",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.Num": {
+  "title": "Num",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "int",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.IsEmpty": {
+  "title": "Is Empty",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.ToArray": {
+  "title": "To Array",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "int",
+    "c": "array"
+   }
+  ]
+ },
+ "UMeshletTriangleArray.GetComponent": {
+  "title": "Get Component",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "object",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.SelectSphere": {
+  "title": "Select Sphere",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Center",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Radius",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   },
+   {
+    "n": "Op",
+    "k": "byte",
+    "c": "",
+    "v": "Replace"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.SelectBox": {
+  "title": "Select Box",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Center",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Half Extent",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Rotation",
+    "k": "rotator",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Op",
+    "k": "byte",
+    "c": "",
+    "v": "Replace"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.SelectCylinder": {
+  "title": "Select Cylinder",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Center",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Radius",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   },
+   {
+    "n": "Half Height",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   },
+   {
+    "n": "Rotation",
+    "k": "rotator",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Op",
+    "k": "byte",
+    "c": "",
+    "v": "Replace"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.SelectConnected": {
+  "title": "Select Connected",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.Combine": {
+  "title": "Combine",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Other",
+    "k": "object",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Op",
+    "k": "byte",
+    "c": "",
+    "v": "Replace"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.Copy": {
+  "title": "Copy",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "object",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.GetVertices": {
+  "title": "Get Vertices",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "int",
+    "c": "array"
+   }
+  ]
+ },
+ "UMeshletTriangleArray.GetBounds": {
+  "title": "Get Bounds",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "struct",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.GetArea": {
+  "title": "Get Area",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "float",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.GetCenter": {
+  "title": "Get Center",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "vector",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.GetAverageNormal": {
+  "title": "Get Average Normal",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "vector",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.RemoveFromMesh": {
+  "title": "Remove from Mesh",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Commit",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "int",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.TranslateVertices": {
+  "title": "Translate Vertices",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Offset",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Commit",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.SetWeights": {
+  "title": "Set Weights",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Weights",
+    "k": "struct",
+    "c": "array",
+    "v": ""
+   },
+   {
+    "n": "Commit",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "int",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.SetBoneWeight": {
+  "title": "Set Bone Weight",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Weight",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   },
+   {
+    "n": "Commit",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "int",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.AddBoneWeight": {
+  "title": "Add Bone Weight",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Delta",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   },
+   {
+    "n": "Commit",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "int",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.RemoveBone": {
+  "title": "Remove Bone",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Bone",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Commit",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "int",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.DrawDebug": {
+  "title": "Draw Debug",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Color",
+    "k": "struct",
+    "c": "",
+    "v": "Green"
+   },
+   {
+    "n": "Duration",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   },
+   {
+    "n": "Thickness",
+    "k": "float",
+    "c": "",
+    "v": "0.0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTriangleArray.OnTrianglesLost": {
+  "title": "Bind Event to On Triangles Lost",
+  "sub": "Target is Meshlet Triangle Array",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Event",
+    "k": "delegate",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletBladeComponent.FlushNow": {
+  "title": "Flush Now",
+  "sub": "Target is Meshlet Blade Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Final",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletBladeComponent.ResetTargets": {
+  "title": "Reset Targets",
+  "sub": "Target is Meshlet Blade Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletBladeComponent.AddTarget": {
+  "title": "Add Target",
+  "sub": "Target is Meshlet Blade Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": "",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletBladeComponent.RemoveTarget": {
+  "title": "Remove Target",
+  "sub": "Target is Meshlet Blade Component",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": "",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletBladeComponent.OnCutStep": {
+  "title": "On Cut Step (MeshletBlade)",
+  "sub": "",
+  "kind": "event",
+  "in": [],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletBladeComponent.OnCutAt": {
+  "title": "On Cut At (MeshletBlade)",
+  "sub": "",
+  "kind": "event",
+  "in": [],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Hit",
+    "k": "struct",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletBladeComponent.OnCutFinished": {
+  "title": "On Cut Finished (MeshletBlade)",
+  "sub": "",
+  "kind": "event",
+  "in": [],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletBooleanLibrary.BooleanBox": {
+  "title": "Boolean Box",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Operation",
+    "k": "byte",
+    "c": "",
+    "v": "Difference"
+   },
+   {
+    "n": "Center",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Rotation",
+    "k": "rotator",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Half Extent",
+    "k": "vector",
+    "c": "",
+    "v": "10.0, 10.0, 10.0"
+   },
+   {
+    "n": "Async",
+    "k": "bool",
+    "c": "",
+    "v": "true",
+    "a": 1
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletBooleanLibrary.BooleanCylinder": {
+  "title": "Boolean Cylinder",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Operation",
+    "k": "byte",
+    "c": "",
+    "v": "Difference"
+   },
+   {
+    "n": "Center",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Rotation",
+    "k": "rotator",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Radius",
+    "k": "float",
+    "c": "",
+    "v": "10.0"
+   },
+   {
+    "n": "Half Height",
+    "k": "float",
+    "c": "",
+    "v": "10.0"
+   },
+   {
+    "n": "Tolerance",
+    "k": "float",
+    "c": "",
+    "v": "0.5",
+    "a": 1
+   },
+   {
+    "n": "Async",
+    "k": "bool",
+    "c": "",
+    "v": "true",
+    "a": 1
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletBooleanLibrary.BooleanSphere": {
+  "title": "Boolean Sphere",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Operation",
+    "k": "byte",
+    "c": "",
+    "v": "Difference"
+   },
+   {
+    "n": "Center",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Radius",
+    "k": "float",
+    "c": "",
+    "v": "10.0"
+   },
+   {
+    "n": "Tolerance",
+    "k": "float",
+    "c": "",
+    "v": "0.5",
+    "a": 1
+   },
+   {
+    "n": "Async",
+    "k": "bool",
+    "c": "",
+    "v": "true",
+    "a": 1
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletBooleanLibrary.BooleanComponent": {
+  "title": "Boolean Component",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Operation",
+    "k": "byte",
+    "c": "",
+    "v": "Difference"
+   },
+   {
+    "n": "Tool",
+    "k": "object",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Async",
+    "k": "bool",
+    "c": "",
+    "v": "true",
+    "a": 1
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletSliceLibrary.SliceByPlane": {
+  "title": "Slice by Plane",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Point",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Normal",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Separate",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   },
+   {
+    "n": "Impulse",
+    "k": "float",
+    "c": "",
+    "v": "0.0",
+    "a": 1
+   },
+   {
+    "n": "Async",
+    "k": "bool",
+    "c": "",
+    "v": "true",
+    "a": 1
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletSliceLibrary.SliceByRectangle": {
+  "title": "Slice by Rectangle",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Center",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Rotation",
+    "k": "rotator",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Half Size",
+    "k": "struct",
+    "c": "",
+    "v": "50.0, 50.0"
+   },
+   {
+    "n": "Separate",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   },
+   {
+    "n": "Impulse",
+    "k": "float",
+    "c": "",
+    "v": "0.0",
+    "a": 1
+   },
+   {
+    "n": "Async",
+    "k": "bool",
+    "c": "",
+    "v": "true",
+    "a": 1
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletSeparateAsync.SeparatePiecesAsync": {
+  "title": "Separate Pieces",
+  "sub": "",
+  "kind": "async",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Component",
+    "k": "object",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "In Impulse",
+    "k": "float",
+    "c": "",
+    "v": "300.0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Separated",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Failed",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Pieces",
+    "k": "object",
+    "c": "array"
+   }
+  ]
+ },
+ "UMeshletSeparateAsync.Separated": {
+  "title": "Bind Event to Separated",
+  "sub": "Target is Meshlet Separate Async",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Event",
+    "k": "delegate",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletSeparateAsync.Failed": {
+  "title": "Bind Event to Failed",
+  "sub": "Target is Meshlet Separate Async",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Event",
+    "k": "delegate",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTraceLibrary.MeshletLineTraceByChannel": {
+  "title": "Meshlet Line Trace By Channel",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Start",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "End",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Trace Channel",
+    "k": "byte",
+    "c": "",
+    "v": "Visibility"
+   },
+   {
+    "n": "Trace Complex",
+    "k": "bool",
+    "c": "",
+    "v": "false"
+   },
+   {
+    "n": "Actors to Ignore",
+    "k": "object",
+    "c": "array",
+    "v": ""
+   },
+   {
+    "n": "Draw Debug Type",
+    "k": "byte",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Ignore Self",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   },
+   {
+    "n": "Trace Color",
+    "k": "struct",
+    "c": "",
+    "v": "Red",
+    "a": 1
+   },
+   {
+    "n": "Trace Hit Color",
+    "k": "struct",
+    "c": "",
+    "v": "Green",
+    "a": 1
+   },
+   {
+    "n": "Draw Time",
+    "k": "float",
+    "c": "",
+    "v": "5.0",
+    "a": 1
+   },
+   {
+    "n": "Thickness",
+    "k": "float",
+    "c": "",
+    "v": "0.0",
+    "a": 1
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Out Hit",
+    "k": "struct",
+    "c": ""
+   },
+   {
+    "n": "Out Meshlet Hit",
+    "k": "struct",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletFileLibrary.ExportOBJ": {
+  "title": "Export OBJ",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Component",
+    "k": "object",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "File Path",
+    "k": "string",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Posed",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   },
+   {
+    "n": "Axes",
+    "k": "byte",
+    "c": "",
+    "v": "YUp"
+   },
+   {
+    "n": "Scale",
+    "k": "float",
+    "c": "",
+    "v": "1.0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletFileLibrary.ImportOBJ": {
+  "title": "Import OBJ",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "File Path",
+    "k": "string",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Materials",
+    "k": "name",
+    "c": "map",
+    "v": ""
+   },
+   {
+    "n": "Axes",
+    "k": "byte",
+    "c": "",
+    "v": "YUp"
+   },
+   {
+    "n": "Scale",
+    "k": "float",
+    "c": "",
+    "v": "1.0"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "object",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletFileLibrary.ExportFBX": {
+  "title": "Export FBX",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Component",
+    "k": "object",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "File Path",
+    "k": "string",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Posed",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   },
+   {
+    "n": "Scale",
+    "k": "float",
+    "c": "",
+    "v": "1.0"
+   },
+   {
+    "n": "Compress",
+    "k": "bool",
+    "c": "",
+    "v": "false"
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletFileLibrary.ImportFBX": {
+  "title": "Import FBX",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "File Path",
+    "k": "string",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Materials",
+    "k": "name",
+    "c": "map",
+    "v": ""
+   },
+   {
+    "n": "Scale",
+    "k": "float",
+    "c": "",
+    "v": "1.0"
+   },
+   {
+    "n": "Skeleton",
+    "k": "object",
+    "c": "",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "object",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletFileLibrary.SetMeshletAsset": {
+  "title": "Set Meshlet Asset",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Component",
+    "k": "object",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Asset",
+    "k": "object",
+    "c": "",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletImportAsync.ImportMeshFileAsync": {
+  "title": "Import Mesh File Async",
+  "sub": "",
+  "kind": "async",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "File Path",
+    "k": "string",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Materials",
+    "k": "name",
+    "c": "map",
+    "v": ""
+   },
+   {
+    "n": "Axes",
+    "k": "byte",
+    "c": "",
+    "v": "YUp"
+   },
+   {
+    "n": "Scale",
+    "k": "float",
+    "c": "",
+    "v": "1.0"
+   },
+   {
+    "n": "Skeleton",
+    "k": "object",
+    "c": "",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "On Imported",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "On Failed",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Asset",
+    "k": "object",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletImportAsync.OnImported": {
+  "title": "Bind Event to On Imported",
+  "sub": "Target is Meshlet Import Async",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Event",
+    "k": "delegate",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletImportAsync.OnFailed": {
+  "title": "Bind Event to On Failed",
+  "sub": "Target is Meshlet Import Async",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Event",
+    "k": "delegate",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletCrowdSubsystem.SetConfig": {
+  "title": "Set Config",
+  "sub": "Target is Meshlet Crowd Subsystem",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "In Config",
+    "k": "struct",
+    "c": "",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletCrowdSubsystem.GetConfig": {
+  "title": "Get Config",
+  "sub": "Target is Meshlet Crowd Subsystem",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "struct",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletCrowdSubsystem.GetMemberCount": {
+  "title": "Get Member Count",
+  "sub": "Target is Meshlet Crowd Subsystem",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "int",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletCrowdSubsystem.GetBandMemberCount": {
+  "title": "Get Band Member Count",
+  "sub": "Target is Meshlet Crowd Subsystem",
+  "kind": "pure",
+  "in": [
+   {
+    "n": "Target",
+    "k": "object",
+    "c": ""
+   },
+   {
+    "n": "Band",
+    "k": "int",
+    "c": "",
+    "v": "0"
+   }
+  ],
+  "out": [
+   {
+    "n": "Return Value",
+    "k": "int",
+    "c": ""
+   }
+  ]
+ },
+ "UConverterUtility.BakeMeshlets": {
+  "title": "Bake Meshlets",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Source Mesh",
+    "k": "object",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Output Dir",
+    "k": "string",
+    "c": "",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ },
+ "UConverterUtility.BakeSkeletalMeshlets": {
+  "title": "Bake Skeletal Meshlets",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Source Mesh",
+    "k": "object",
+    "c": "",
+    "v": ""
+   },
+   {
+    "n": "Output Dir",
+    "k": "string",
+    "c": "",
+    "v": ""
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   }
+  ]
+ }
+}
