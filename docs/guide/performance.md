@@ -22,6 +22,11 @@ Physics is often the first limit, before the cuts. Pieces that touch cost more t
 - Lower **Max Convexes Per Body** on objects that are cut many times.
 - Give debris a collision profile that ignores other debris, when it suits your game.
 
+## Traces
+
+- On characters, leave **Trace Complex** off when you do not need the triangle. See [Trace Complex](./queries#trace-complex).
+- Prefer a single trace to a **Multi** one **For Objects**, which goes through everything on the line.
+
 ## Characters
 
 Use the [crowd system](./crowd).

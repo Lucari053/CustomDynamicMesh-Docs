@@ -4564,6 +4564,526 @@
    }
   ]
  },
+ "UMeshletTraceLibrary.MeshletLineTraceMultiByChannel": {
+  "title": "Multi Meshlet Line Trace By Channel",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Start",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "End",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Trace Channel",
+    "k": "byte",
+    "c": "",
+    "v": "Visibility"
+   },
+   {
+    "n": "Trace Complex",
+    "k": "bool",
+    "c": "",
+    "v": "false"
+   },
+   {
+    "n": "Actors to Ignore",
+    "k": "object",
+    "c": "array",
+    "v": ""
+   },
+   {
+    "n": "Draw Debug Type",
+    "k": "byte",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Ignore Self",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   },
+   {
+    "n": "Trace Color",
+    "k": "struct",
+    "c": "",
+    "v": "Red",
+    "a": 1
+   },
+   {
+    "n": "Trace Hit Color",
+    "k": "struct",
+    "c": "",
+    "v": "Green",
+    "a": 1
+   },
+   {
+    "n": "Draw Time",
+    "k": "float",
+    "c": "",
+    "v": "5.0",
+    "a": 1
+   },
+   {
+    "n": "Thickness",
+    "k": "float",
+    "c": "",
+    "v": "0.0",
+    "a": 1
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Out Hits",
+    "k": "struct",
+    "c": "array"
+   },
+   {
+    "n": "Out Meshlet Hits",
+    "k": "struct",
+    "c": "array"
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTraceLibrary.MeshletLineTraceForObjects": {
+  "title": "Meshlet Line Trace For Objects",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Start",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "End",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Object Types",
+    "k": "struct",
+    "c": "array",
+    "v": ""
+   },
+   {
+    "n": "Trace Complex",
+    "k": "bool",
+    "c": "",
+    "v": "false"
+   },
+   {
+    "n": "Actors to Ignore",
+    "k": "object",
+    "c": "array",
+    "v": ""
+   },
+   {
+    "n": "Draw Debug Type",
+    "k": "byte",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Ignore Self",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   },
+   {
+    "n": "Trace Color",
+    "k": "struct",
+    "c": "",
+    "v": "Red",
+    "a": 1
+   },
+   {
+    "n": "Trace Hit Color",
+    "k": "struct",
+    "c": "",
+    "v": "Green",
+    "a": 1
+   },
+   {
+    "n": "Draw Time",
+    "k": "float",
+    "c": "",
+    "v": "5.0",
+    "a": 1
+   },
+   {
+    "n": "Thickness",
+    "k": "float",
+    "c": "",
+    "v": "0.0",
+    "a": 1
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Out Hit",
+    "k": "struct",
+    "c": ""
+   },
+   {
+    "n": "Out Meshlet Hit",
+    "k": "struct",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTraceLibrary.MeshletLineTraceMultiForObjects": {
+  "title": "Multi Meshlet Line Trace For Objects",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Start",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "End",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Object Types",
+    "k": "struct",
+    "c": "array",
+    "v": ""
+   },
+   {
+    "n": "Trace Complex",
+    "k": "bool",
+    "c": "",
+    "v": "false"
+   },
+   {
+    "n": "Actors to Ignore",
+    "k": "object",
+    "c": "array",
+    "v": ""
+   },
+   {
+    "n": "Draw Debug Type",
+    "k": "byte",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Ignore Self",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   },
+   {
+    "n": "Trace Color",
+    "k": "struct",
+    "c": "",
+    "v": "Red",
+    "a": 1
+   },
+   {
+    "n": "Trace Hit Color",
+    "k": "struct",
+    "c": "",
+    "v": "Green",
+    "a": 1
+   },
+   {
+    "n": "Draw Time",
+    "k": "float",
+    "c": "",
+    "v": "5.0",
+    "a": 1
+   },
+   {
+    "n": "Thickness",
+    "k": "float",
+    "c": "",
+    "v": "0.0",
+    "a": 1
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Out Hits",
+    "k": "struct",
+    "c": "array"
+   },
+   {
+    "n": "Out Meshlet Hits",
+    "k": "struct",
+    "c": "array"
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTraceLibrary.MeshletLineTraceByProfile": {
+  "title": "Meshlet Line Trace By Profile",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Start",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "End",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Profile Name",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Trace Complex",
+    "k": "bool",
+    "c": "",
+    "v": "false"
+   },
+   {
+    "n": "Actors to Ignore",
+    "k": "object",
+    "c": "array",
+    "v": ""
+   },
+   {
+    "n": "Draw Debug Type",
+    "k": "byte",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Ignore Self",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   },
+   {
+    "n": "Trace Color",
+    "k": "struct",
+    "c": "",
+    "v": "Red",
+    "a": 1
+   },
+   {
+    "n": "Trace Hit Color",
+    "k": "struct",
+    "c": "",
+    "v": "Green",
+    "a": 1
+   },
+   {
+    "n": "Draw Time",
+    "k": "float",
+    "c": "",
+    "v": "5.0",
+    "a": 1
+   },
+   {
+    "n": "Thickness",
+    "k": "float",
+    "c": "",
+    "v": "0.0",
+    "a": 1
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Out Hit",
+    "k": "struct",
+    "c": ""
+   },
+   {
+    "n": "Out Meshlet Hit",
+    "k": "struct",
+    "c": ""
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
+ "UMeshletTraceLibrary.MeshletLineTraceMultiByProfile": {
+  "title": "Multi Meshlet Line Trace By Profile",
+  "sub": "",
+  "kind": "call",
+  "in": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Start",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "End",
+    "k": "vector",
+    "c": "",
+    "v": "0, 0, 0"
+   },
+   {
+    "n": "Profile Name",
+    "k": "name",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Trace Complex",
+    "k": "bool",
+    "c": "",
+    "v": "false"
+   },
+   {
+    "n": "Actors to Ignore",
+    "k": "object",
+    "c": "array",
+    "v": ""
+   },
+   {
+    "n": "Draw Debug Type",
+    "k": "byte",
+    "c": "",
+    "v": "None"
+   },
+   {
+    "n": "Ignore Self",
+    "k": "bool",
+    "c": "",
+    "v": "true"
+   },
+   {
+    "n": "Trace Color",
+    "k": "struct",
+    "c": "",
+    "v": "Red",
+    "a": 1
+   },
+   {
+    "n": "Trace Hit Color",
+    "k": "struct",
+    "c": "",
+    "v": "Green",
+    "a": 1
+   },
+   {
+    "n": "Draw Time",
+    "k": "float",
+    "c": "",
+    "v": "5.0",
+    "a": 1
+   },
+   {
+    "n": "Thickness",
+    "k": "float",
+    "c": "",
+    "v": "0.0",
+    "a": 1
+   }
+  ],
+  "out": [
+   {
+    "n": "",
+    "k": "exec",
+    "c": ""
+   },
+   {
+    "n": "Out Hits",
+    "k": "struct",
+    "c": "array"
+   },
+   {
+    "n": "Out Meshlet Hits",
+    "k": "struct",
+    "c": "array"
+   },
+   {
+    "n": "Return Value",
+    "k": "bool",
+    "c": ""
+   }
+  ]
+ },
  "UMeshletFileLibrary.ExportOBJ": {
   "title": "Export OBJ",
   "sub": "",

@@ -217,7 +217,7 @@ def members(body, t, is_class):
             head = clean(body[e:p]); name = head.split()[-1].lstrip("*&"); ret = clean(re.sub(r"\b(static|virtual)\b", "", head[:head.rindex(name)]))
             args = []
             for a in split(body[p + 1: q - 1]):
-                dec, _, dv = a.partition("="); x = re.match(r"(.*?[\s*&])(\w+)$", dec.strip(), re.S)
+                a = re.sub(r"\bUPARAM\s*\((?:[^()]|\([^()]*\))*\)\s*", "", a); dec, _, dv = a.partition("="); x = re.match(r"(.*?[\s*&])(\w+)$", dec.strip(), re.S)
                 args.append({"type": clean(x[1]), "name": x[2], "def": dv.strip() or meta(spec, x[2])})
             wc = meta(spec, "WorldContext")
             t["funcs"].append({"name": name, "ret": ret, "args": [a for a in args if a["name"] != wc], "static": bool(re.search(r"\bstatic\b", head)), "pure": "BlueprintPure" in spec,

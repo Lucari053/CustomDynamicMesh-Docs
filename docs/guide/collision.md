@@ -18,7 +18,11 @@ Small pieces use fewer and simpler hulls than large ones. This keeps a pile of d
 
 ## When it is exact and when it is not
 
-Convex hulls cannot hug a round hole. After many holes in the same place, the limit is reached and the collision becomes coarse there: something can rest on a hole you see through. Use [Meshlet Line Trace By Channel](./queries#line-trace) for what must follow the mesh exactly, such as bullets.
+Convex hulls cannot hug a round hole. After many holes in the same place, the limit is reached and the collision becomes coarse there: something can rest on a hole you see through. Use [Meshlet Line Trace By Channel](./queries#which-trace) for what must follow the mesh exactly, such as bullets.
+
+## See it
+
+The collision views of the engine show the hulls of meshlet components, as edited: **Show > Collision**, and the **Player Collision** and **Visibility Collision** view modes.
 
 ## Skinned meshes
 

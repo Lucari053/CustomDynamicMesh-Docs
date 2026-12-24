@@ -19,7 +19,7 @@ If you did separate, some matter still joins the parts. **Count Mesh Component**
 
 ## A thin lip stays where the cut starts
 
-The target was added when the blade was already inside. Look for targets further ahead. See [Blade](./blade#set-it-up).
+The target was added when the blade was already inside. Add it in the blade's own **Begin Overlap**. See [Blade](./blade#set-it-up).
 
 ## The mesh is grey
 
@@ -36,7 +36,11 @@ Fill [Nested Slots](./nested-matter) so that inner parts stay with the matter ar
 
 ## Pieces do not trigger my overlaps
 
-Pieces are created with overlap events off. Turn them on in your **Separated** handler. See [Separating Pieces](./separation#what-a-piece-keeps).
+A piece takes **Generate Overlap Events** from the mesh it left. Turn it on there. See [Separating Pieces](./separation#what-a-piece-keeps).
+
+## The trace gives no triangle
+
+On a skinned mesh, turn on **Trace Complex**. Without it, the trace meets the physics asset. The engine's own traces never give a triangle. See [Which trace to use](./queries#which-trace).
 
 ## My edit changes the wrong place
 

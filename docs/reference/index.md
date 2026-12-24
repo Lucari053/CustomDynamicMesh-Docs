@@ -38,7 +38,7 @@ To use the plugin from C++, add `"CustomDynamicMesh"` to the dependencies of you
 
 | Type | Description |
 | --- | --- |
-| [Meshlet Trace Library](./trace#umeshlettracelibrary) | Line traces that hit meshlet components on their drawn triangles. |
+| [Meshlet Trace Library](./trace#umeshlettracelibrary) | Line traces that hit meshlet components on their drawn triangles, where the traces of the engine hit their collision. |
 | [Meshlet Hit Result](./trace#fmeshlethitresult) | Hit result structure returned by meshlet spatial raycasts and geometric queries. |
 
 ## Import and Export

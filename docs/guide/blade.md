@@ -12,7 +12,7 @@ A **Meshlet Blade Component** cuts what it passes through. On each frame, it tak
 
 <Shot src="/blade-setup.png" alt="A blade component in the Blueprint editor, with its outline and its details">A blade with the Axe shape. The component is at its center, and the outline shows the exact volume that cuts. Its cut events are listed under Events.</Shot>
 
-An overlap around the blade is a simple way to find targets:
+The blade has its own overlap events, on its exact shape. **On Component Begin Overlap** of the blade is a simple way to find targets:
 
 ```bp
 over = event On Component Begin Overlap -> Other Actor:object, Other Comp:object
@@ -35,9 +35,15 @@ void AMyTool::OnOverlap(UPrimitiveComponent* Self, AActor* Other, UPrimitiveComp
 ```
 :::
 
+The mesh needs **Generate Overlap Events** on. A fast blade does not miss a mesh it crosses between two frames.
+
 ::: warning Add targets early
-A target is cut from the moment it is added. If you add it when the blade is already inside, the matter crossed before that stays, and a thin lip can remain at the start of the cut. Make the overlap larger than the blade.
+A target added in the blade's own **Begin Overlap** is cut from its surface. If you add it later, when the blade is already inside, the matter crossed before that stays, and a thin lip can remain at the start of the cut.
 :::
+
+## Moving meshes
+
+The blade cuts along its motion relative to the mesh. A mesh that falls on a still blade, or runs into it, is cut the same way. When neither moves, nothing is cut. A mesh that moves more than 10 m in one frame counts as teleported, and is not cut on the way.
 
 ## Separate the pieces
 

@@ -28,12 +28,10 @@ Mesh->SeparatePieces(200.f);
 ## What a piece keeps
 
 - The materials, nested slots and locked slots of its parent.
+- **Generate Overlap Events**, as set on its parent. Turn it off when many pieces fall at once and none needs it.
 - Its place in the pose, on a skinned mesh. With a physics asset, it also keeps its bones and falls as a ragdoll.
 
-What a piece does **not** take:
-
-- **Overlap events.** They are turned off to keep many falling pieces cheap. Call **Set Generate Overlap Events** on the pieces that need them.
-- **The collision profile**, when the piece is a rigid object. Call **Set Collision Profile Name** on the pieces if the default does not suit your game.
+It does **not** take the collision profile, when the piece is a rigid object. Call **Set Collision Profile Name** on the pieces if the default does not suit your game.
 
 ## Attached components
 
